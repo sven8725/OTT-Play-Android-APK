@@ -1,0 +1,9 @@
+{
+  "package": "com.sven8725.astplayer",
+  "version": "0.3.26",
+  "versionCode": 39,
+  "architecture": "universal",
+  "size": 100128866,
+  "digest": "sha256:b69019cdccc39ed3272bd28ac4c632ca5112ab1b3f1835c9dfa095e2e095e7be",
+  "retention": "permanent owner-requested reserve"
+}
