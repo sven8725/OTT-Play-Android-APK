@@ -1,8 +1,8 @@
 {
   "package": "com.sven8725.astplayer",
-  "version": "0.3.55",
-  "versionCode": 68,
-  "size": 52508081,
-  "digest": "sha256:cd2d76c342692285f9f585eef91d9d40d7b90c26c588346158a2fb5fdf82c31f",
+  "version": "0.3.56",
+  "versionCode": 69,
+  "size": 52512177,
+  "digest": "sha256:1bf6f5cdd8db95dd7b06742834d0ad71340590571e18e1fcfa1129bec1181644",
   "architecture": "arm"
 }
